@@ -403,5 +403,14 @@
     "duration_min": 24.21,
     "video_file": "podcast_ep45_20261127_193455.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "If Our Puddles Were Puddles of Paint: A Splashy Art Adventure!",
+    "date": "2026-11-28T18:37:08.377120",
+    "duration_sec": 1456.82,
+    "duration_min": 24.28,
+    "video_file": "podcast_ep46_20261128_182148.mp4",
+    "platform": "None"
   }
 ]
