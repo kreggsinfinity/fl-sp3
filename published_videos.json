@@ -412,5 +412,14 @@
     "duration_min": 24.28,
     "video_file": "podcast_ep46_20261128_182148.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "If Our Backpacks Could Talk: What's Inside Your Awesome Day?",
+    "date": "2026-11-29T19:07:15.941895",
+    "duration_sec": 1590.07,
+    "duration_min": 26.5,
+    "video_file": "podcast_ep47_20261129_184857.mp4",
+    "platform": "None"
   }
 ]
