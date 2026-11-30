@@ -421,5 +421,14 @@
     "duration_min": 26.5,
     "video_file": "podcast_ep47_20261129_184857.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "If Our Socks Could Explore the Deep Blue Sea! 🧦🌊",
+    "date": "2026-11-30T23:44:38.284072",
+    "duration_sec": 1403.69,
+    "duration_min": 23.39,
+    "video_file": "podcast_ep48_20261130_233138.mp4",
+    "platform": "None"
   }
 ]
