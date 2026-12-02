@@ -431,6 +431,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.39,
     "video_file": "podcast_ep48_20261130_233138.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "If Our Dreams Could Become Superpowers! Zooming into Awesome Abilities!",
+    "date": "2026-12-02T08:22:23.110373",
+    "duration_sec": 1547.62,
+    "duration_min": 25.79,
+    "video_file": "podcast_ep49_20261202_080951.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
