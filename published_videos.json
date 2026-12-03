@@ -439,5 +439,14 @@
     "duration_min": 25.79,
     "video_file": "podcast_ep49_20261202_080951.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "Why Do Cats Purr and Dogs Wag Tails?",
+    "date": "2026-12-03T13:04:10.269638",
+    "duration_sec": 1676.49,
+    "duration_min": 27.94,
+    "video_file": "podcast_ep50_20261203_124718.mp4",
+    "platform": "None"
   }
 ]
