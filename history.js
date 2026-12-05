@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.97,
     "video_file": "podcast_ep51_20261204_191958.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "If Our Drawings Could Come to Life and Explore the City!",
+    "date": "2026-12-05T19:11:33.495700",
+    "duration_sec": 1384.44,
+    "duration_min": 23.07,
+    "video_file": "podcast_ep52_20261205_185158.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
