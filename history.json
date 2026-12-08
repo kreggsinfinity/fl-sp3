@@ -484,5 +484,14 @@
     "duration_min": 24.8,
     "video_file": "podcast_ep54_20261207_235647.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "If Our Bicycles Could Fly: A Zooming Adventure to the Moon!",
+    "date": "2026-12-08T22:20:39.944558",
+    "duration_sec": 1443.29,
+    "duration_min": 24.05,
+    "video_file": "podcast_ep55_20261208_220011.mp4",
+    "platform": "None"
   }
 ]
