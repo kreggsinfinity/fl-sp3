@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.05,
     "video_file": "podcast_ep55_20261208_220011.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "If Our Teddy Bears Could Drive Race Cars! A Speedy Adventure!",
+    "date": "2026-12-10T01:18:30.956302",
+    "duration_sec": 1475.23,
+    "duration_min": 24.59,
+    "video_file": "podcast_ep56_20261210_010152.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
