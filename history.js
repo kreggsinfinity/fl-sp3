@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.59,
     "video_file": "podcast_ep56_20261210_010152.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "If Our Teddy Bears Could Teach Us About Space! A Galactic Hug Adventure!",
+    "date": "2026-12-11T04:05:16.898106",
+    "duration_sec": 1477.7,
+    "duration_min": 24.63,
+    "video_file": "podcast_ep57_20261211_034309.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
