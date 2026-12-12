@@ -511,5 +511,14 @@
     "duration_min": 24.63,
     "video_file": "podcast_ep57_20261211_034309.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 58,
+    "topic": "If Our Rainbows Had a Secret Snack Bar! A Colorful Conversation!",
+    "date": "2026-12-12T03:51:10.136813",
+    "duration_sec": 1573.61,
+    "duration_min": 26.23,
+    "video_file": "podcast_ep58_20261212_033624.mp4",
+    "platform": "None"
   }
 ]
