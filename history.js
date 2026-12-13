@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 26.23,
     "video_file": "podcast_ep58_20261212_033624.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "If Our Trees Could Grow Gummy Bears: A Sweet Adventure in the Forest!",
+    "date": "2026-12-13T02:29:37.738901",
+    "duration_sec": 1460.49,
+    "duration_min": 24.34,
+    "video_file": "podcast_ep59_20261213_020959.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
