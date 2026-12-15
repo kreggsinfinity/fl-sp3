@@ -538,5 +538,14 @@
     "duration_min": 23.37,
     "video_file": "podcast_ep60_20261214_020638.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "If Our Shadows Could Dance: A Giggle-Worthy Light Show Adventure!",
+    "date": "2026-12-15T08:12:03.422731",
+    "duration_sec": 1387.94,
+    "duration_min": 23.13,
+    "video_file": "podcast_ep61_20261215_075158.mp4",
+    "platform": "None"
   }
 ]
