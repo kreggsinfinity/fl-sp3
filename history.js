@@ -557,6 +557,15 @@ const PODCAST_HISTORY = [
     "duration_min": 27.87,
     "video_file": "podcast_ep62_20261216_045001.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "If Our School Bus Could Explore the Ocean Floor!",
+    "date": "2026-12-16T20:16:03.050957",
+    "duration_sec": 1423.08,
+    "duration_min": 23.72,
+    "video_file": "podcast_ep63_20261216_200014.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
