@@ -548,6 +548,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.13,
     "video_file": "podcast_ep61_20261215_075158.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "If Our Feelings Could Wear Outfits! A Fashionable Chat About Emotions!",
+    "date": "2026-12-16T05:08:03.838402",
+    "duration_sec": 1671.91,
+    "duration_min": 27.87,
+    "video_file": "podcast_ep62_20261216_045001.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
