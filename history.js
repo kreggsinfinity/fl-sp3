@@ -566,6 +566,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.72,
     "video_file": "podcast_ep63_20261216_200014.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 64,
+    "topic": "If Our Gardens Could Giggle: A Bug's Eye View Adventure!",
+    "date": "2026-12-17T17:00:29.989779",
+    "duration_sec": 1509.29,
+    "duration_min": 25.15,
+    "video_file": "podcast_ep64_20261217_164734.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
