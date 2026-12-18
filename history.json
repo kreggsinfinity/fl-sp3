@@ -574,5 +574,14 @@
     "duration_min": 25.15,
     "video_file": "podcast_ep64_20261217_164734.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "If Our Crayons Could Sing a Song About Friendship!",
+    "date": "2026-12-18T16:46:27.924138",
+    "duration_sec": 1415.04,
+    "duration_min": 23.58,
+    "video_file": "podcast_ep65_20261218_162622.mp4",
+    "platform": "None"
   }
 ]
