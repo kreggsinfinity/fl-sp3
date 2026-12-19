@@ -583,5 +583,14 @@
     "duration_min": 23.58,
     "video_file": "podcast_ep65_20261218_162622.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "If Our Pencils Could Write Amazing Stories: A Creative Adventure!",
+    "date": "2026-12-19T15:53:38.962266",
+    "duration_sec": 1606.97,
+    "duration_min": 26.78,
+    "video_file": "podcast_ep66_20261219_153245.mp4",
+    "platform": "None"
   }
 ]
