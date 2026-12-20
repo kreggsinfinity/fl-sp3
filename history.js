@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 26.78,
     "video_file": "podcast_ep66_20261219_153245.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 67,
+    "topic": "A Secret Trip to Outer Space",
+    "date": "2026-12-20T16:07:59.651733",
+    "duration_sec": 1668.5,
+    "duration_min": 27.81,
+    "video_file": "podcast_ep67_20261220_154533.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
