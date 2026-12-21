@@ -602,6 +602,15 @@ const PODCAST_HISTORY = [
     "duration_min": 27.81,
     "video_file": "podcast_ep67_20261220_154533.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "If Our Clouds Could Carry Us to Candy Land!",
+    "date": "2026-12-21T20:06:33.844110",
+    "duration_sec": 1482.82,
+    "duration_min": 24.71,
+    "video_file": "podcast_ep68_20261221_195337.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
