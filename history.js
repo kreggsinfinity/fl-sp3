@@ -611,6 +611,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.71,
     "video_file": "podcast_ep68_20261221_195337.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "If Our Crayons Could Taste the Rainbow! A Flavorful Art Adventure!",
+    "date": "2026-12-22T17:55:32.552024",
+    "duration_sec": 1531.82,
+    "duration_min": 25.53,
+    "video_file": "podcast_ep69_20261222_173825.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
