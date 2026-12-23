@@ -619,5 +619,14 @@
     "duration_min": 25.53,
     "video_file": "podcast_ep69_20261222_173825.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "If Our Puddles Held Tiny Islands: A Splashy Adventure to Miniature Worlds!",
+    "date": "2026-12-23T17:43:22.314027",
+    "duration_sec": 1399.49,
+    "duration_min": 23.32,
+    "video_file": "podcast_ep70_20261223_172914.mp4",
+    "platform": "None"
   }
 ]
