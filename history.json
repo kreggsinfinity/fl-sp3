@@ -628,5 +628,14 @@
     "duration_min": 23.32,
     "video_file": "podcast_ep70_20261223_172914.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "If Our Stuffed Animals Could Go to School! A Fuzzy First Day Adventure!",
+    "date": "2026-12-24T17:45:02.911457",
+    "duration_sec": 1542.24,
+    "duration_min": 25.7,
+    "video_file": "podcast_ep71_20261224_172358.mp4",
+    "platform": "None"
   }
 ]
