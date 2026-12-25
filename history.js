@@ -638,6 +638,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.7,
     "video_file": "podcast_ep71_20261224_172358.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 72,
+    "topic": "If Our Shadows Could Play Hide-and-Seek in Space!",
+    "date": "2026-12-25T17:39:14.900600",
+    "duration_sec": 1566.07,
+    "duration_min": 26.1,
+    "video_file": "podcast_ep72_20261225_171826.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
