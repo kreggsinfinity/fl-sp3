@@ -647,6 +647,15 @@ const PODCAST_HISTORY = [
     "duration_min": 26.1,
     "video_file": "podcast_ep72_20261225_171826.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "If Our Kitchen Utensils Could Have a Dance Party!",
+    "date": "2026-12-26T16:51:24.806767",
+    "duration_sec": 1478.28,
+    "duration_min": 24.64,
+    "video_file": "podcast_ep73_20261226_163415.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
