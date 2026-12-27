@@ -656,6 +656,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.64,
     "video_file": "podcast_ep73_20261226_163415.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 74,
+    "topic": "If Our Dreams Could Become Delicious Desserts! A Sweet Imagination Adventure!",
+    "date": "2026-12-27T17:20:46.979430",
+    "duration_sec": 1678.01,
+    "duration_min": 27.97,
+    "video_file": "podcast_ep74_20261227_170304.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
