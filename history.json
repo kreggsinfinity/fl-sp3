@@ -673,5 +673,14 @@
     "duration_min": 23.5,
     "video_file": "podcast_ep75_20261228_205842.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "The Mystery of the Playground Treehouse",
+    "date": "2026-12-29T18:29:39.846039",
+    "duration_sec": 1505.73,
+    "duration_min": 25.1,
+    "video_file": "podcast_ep76_20261229_181326.mp4",
+    "platform": "None"
   }
 ]
