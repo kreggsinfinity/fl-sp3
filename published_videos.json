@@ -682,5 +682,14 @@
     "duration_min": 25.1,
     "video_file": "podcast_ep76_20261229_181326.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "If Our Shadows Could Talk: Unlocking Secret Messages!",
+    "date": "2026-12-30T18:14:51.788294",
+    "duration_sec": 1631.62,
+    "duration_min": 27.19,
+    "video_file": "podcast_ep77_20261230_175256.mp4",
+    "platform": "None"
   }
 ]
