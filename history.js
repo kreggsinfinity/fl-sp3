@@ -692,6 +692,15 @@ const PODCAST_HISTORY = [
     "duration_min": 27.19,
     "video_file": "podcast_ep77_20261230_175256.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 78,
+    "topic": "If Our Backpacks Could Carry Us to Secret Animal Habitats!",
+    "date": "2026-12-31T18:22:34.138220",
+    "duration_sec": 1618.46,
+    "duration_min": 26.97,
+    "video_file": "podcast_ep78_20261231_180029.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
