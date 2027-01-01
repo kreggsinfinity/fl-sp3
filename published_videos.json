@@ -700,5 +700,14 @@
     "duration_min": 26.97,
     "video_file": "podcast_ep78_20261231_180029.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 79,
+    "topic": "If Our Socks Could Talk! A Laundry Day Adventure to Sock City!",
+    "date": "2027-01-01T18:47:05.562699",
+    "duration_sec": 1707.41,
+    "duration_min": 28.46,
+    "video_file": "podcast_ep79_20270101_182408.mp4",
+    "platform": "None"
   }
 ]
