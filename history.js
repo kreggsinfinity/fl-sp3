@@ -710,6 +710,15 @@ const PODCAST_HISTORY = [
     "duration_min": 28.46,
     "video_file": "podcast_ep79_20270101_182408.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 80,
+    "topic": "If Our Play-Doh Could Build a Secret Underwater City!",
+    "date": "2027-01-02T17:18:10.520237",
+    "duration_sec": 1406.4,
+    "duration_min": 23.44,
+    "video_file": "podcast_ep80_20270102_165950.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
